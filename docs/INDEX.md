@@ -1,0 +1,107 @@
+# Documentation Index
+
+Start with **[FEATURES_AND_CODE_OVERVIEW.md](FEATURES_AND_CODE_OVERVIEW.md)** — one
+document that maps every major feature to the source files that implement it.
+
+## By topic
+
+### Architecture & Project layout
+- `FEATURES_AND_CODE_OVERVIEW.md` — all features + file map (read first)
+- `SYSTEM_FLOW_AND_INTEGRATIONS.md` — end-to-end flow, AI model blocks, 1-figure full system block diagram, integrations catalogue
+- `MODULES_REFERENCE.md` — per-module reference (Email/OTP, GPA, Notifications, TA, Theme, Router, etc.)
+- `BLOCK_DIAGRAMS.md` — Mermaid block diagrams for every model/subsystem
+- `BLOCK_DIAGRAMS_PLANTUML.md` — PlantUML versions (printable / exportable)
+- `FLOWCHARTS_PLANTUML.md` — 1:1 PlantUML mirror of `BLOCK_DIAGRAMS.md` flowcharts
+- `SEQUENCE_DIAGRAMS.md` — UML sequence diagrams (Actor -> Screen -> Controller -> DB Table) for every flow
+- `ARCHITECTURE.md`
+- `ARCHITECTURE_DIAGRAM.md`
+- `PROJECT_STRUCTURE.md`
+- `PROJECT_INDEX.md`
+- `TECHNOLOGY_CHOICES.md`
+
+### Auth & Security
+- `LOCAL_ENCRYPTION_AND_SECURE_STORAGE.md`
+- `SECURITY_BASELINE.md`
+- `GO_LIVE_SECURITY_CHECKLIST.md`
+- `OTP_EMAIL_SETUP.md`
+
+### Attendance (QR + Face)
+- `FEATURES_AND_CODE_OVERVIEW.md` §6 (QR), §7 (Face), §8 (Offline/Sync)
+- `QR_SCREEN_ENHANCEMENTS.md`
+- `LIVE_ATTENDANCE_FIX.md`
+- `CRITICAL_FIX_APPLIED.md`
+
+### Prediction & Grades
+- `PREDICTION.md`
+- `PREDICTION_OVERVIEW_AND_EXAMPLES.md`
+- `PREDICTION_SETTINGS_EPHEMERAL_MODE.md`
+- `GRADE_SCALES_AND_WEIGHTS.md`
+- `STANDARD_WEIGHTS_AND_DEGREES.md`
+- `MODEL_TRAINING.md`
+
+### Database & API
+- `DATABASE_SCHEMA_ANALYSIS.md`
+- `API_REFERENCE.md`
+
+### UX / UI
+- `APP_UPDATES_AND_ONBOARDING.md`
+- `DASHBOARD_CONSTANTS_REFERENCE.md`
+- `DASHBOARD_OPTIMIZATION_REPORT.md`
+- `SEARCH_UI_COMPLETE_OVERVIEW.md`
+- `SEARCH_UI_ENHANCEMENT_PLAN.md`
+- `SEARCH_UI_IMPLEMENTATION_GUIDE.md`
+- `STUDENT_PROFILE_UI_REDESIGN.md`
+- `STUDENT_PROFILE_VISUAL_GUIDE.md`
+- `STUDENT_PROFILE_QUICK_REFERENCE.md`
+- `WELCOME_SCREEN_ENHANCEMENTS.md`
+
+### Localization
+- `ARABIC_INTEGRATION_GUIDE.md`
+- `ARABIC_LANGUAGE_COMPLETE_REFERENCE.md`
+- `ARABIC_SUPPORT_GUIDE.md`
+- `CHANGE_LANGUAGE_FROM_ANY_PAGE.md`
+- `GO_HERE_TO_CHANGE_LANGUAGE.md`
+- `WHERE_TO_CHANGE_LANGUAGE.md`
+
+### Testing
+- `TESTING_CHAPTER_GUIDE.md` — ready-to-use Testing chapter structure for the thesis
+- `SYSTEM_TEST_PLAN.md`
+- `SYSTEM_TEST_CASES.md`
+- `SYSTEM_TEST_DATA_SHEET.md`
+- `SYSTEM_TEST_REPORT.md`
+- `SYSTEM_TESTING_SCENARIOS_STYLE.md`
+- `SYSTEM_BUG_LOG.md`
+
+### Deployment & Setup
+- `DEPLOYMENT.md`
+- `STEP_BY_STEP_SETUP.md`
+- `QUICK_START.md`
+- `RUN_FLUTTER_PUB_GET.md`
+
+### Change history / Fix logs
+- `CHANGELOG_AND_CHANGES.md`
+- `COMPLETE_FIXES_SUMMARY.md`
+- `COMPLETE_FIX_GUIDE.md`
+- `COMPLETE_FIX_SUMMARY.md`
+- `COMPLETE_PROJECT_DELIVERY.md`
+- `COMPLETE_SOLUTION_GUIDE.md`
+- `CONS_AND_RECOMMENDATIONS.md`
+- `FINAL_FIX_INSTRUCTIONS.md`
+- `FINAL_IMPLEMENTATION_SUMMARY.md`
+- `FIX_IMPLEMENTATION_README.md`
+- `IMPLEMENTATION_COMPLETE.md`
+- `IMPLEMENTATION_GUIDE.md`
+- `PDF_REPORT_FIX.md`
+- `MASTER_COMPLETION_CHECKLIST.md`
+- `OPTIMIZATION_COMPLETE_SUMMARY.md`
+- `OPTIMIZATION_COMPLETION_CHECKLIST.md`
+- `FILE_VERIFICATION_REPORT.md`
+- `ALL_CODE_WRITTEN_FOR_YOU.md`
+- `ERRORS_FIXED.md`
+- `EXPLANATION_FOR_DOCTOR.md`
+- `DOCTOR_CHANGE_WEIGHTS.md`
+- `START_HERE.md`
+- `VISUAL_SUMMARY.md`
+- `PROJECT_SUMMARY.md`
+- `FLUTTER_CLASSTRACK_INTEGRATION.md`
+- `CODE_AND_ALGORITHM.md`

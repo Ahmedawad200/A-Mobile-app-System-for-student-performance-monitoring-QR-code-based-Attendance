@@ -1,0 +1,17 @@
+MODEL ACCURACY EVALUATION REPORT
+============================================================
+
+Scales: att 0–10, assign 0–5, quiz 0–5, pract 0–10, mid 0–20, final 0–60
+Model type: LinearRegression
+Test samples: 3000
+
+METRICS:
+  R² score: 0.9671
+  RMSE: 1.9245 points
+  MAE: 1.4965 points
+
+ACCURACY:
+  Within ±1 point: 42.0%
+  Within ±2 points: 70.5%
+  Within ±3 points: 87.9%
+  Within ±5 points: 99.0%

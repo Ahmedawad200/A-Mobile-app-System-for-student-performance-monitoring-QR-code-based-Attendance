@@ -1,0 +1,11 @@
+{
+  "SUPABASE_URL": "https://your-project-ref.supabase.co",
+  "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_your_key_here",
+  "SUPABASE_ANON_KEY": "your_anon_key_here_optional",
+  "FACE_RECOGNITION_BASE_URL": "https://face-recognition-system-qr-code-4.onrender.com",
+  "FACE_API_BEARER_TOKEN": "optional_bearer_token_for_face_api",
+  "FACE_API_SHA256_PIN": "sha256/your_face_api_cert_pin_here",
+  "PREDICTION_API_BASE_URL": "https://student-grade-prediction-api.onrender.com",
+  "PREDICTION_API_BEARER_TOKEN": "optional_bearer_token_for_prediction_api",
+  "PREDICTION_API_SHA256_PIN": "sha256/your_prediction_api_cert_pin_here"
+}

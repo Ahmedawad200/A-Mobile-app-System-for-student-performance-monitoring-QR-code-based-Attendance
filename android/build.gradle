@@ -1,0 +1,57 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.buildDir = "../build"
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+subprojects {
+    project.evaluationDependsOn(":app")
+}
+
+// Enforce a configurable Java toolchain for app + plugin subprojects.
+// Default is 11, and you can override via:
+//   android.javaLanguageLevel=17
+// in android/gradle.properties.
+def javaLevel = (findProperty("android.javaLanguageLevel") ?: "11").toString()
+def javaVersion = JavaVersion.toVersion(javaLevel)
+
+subprojects { subproject ->
+    configurations.configureEach {
+        resolutionStrategy.eachDependency { details ->
+            if (details.requested.group == "org.jetbrains.kotlin" &&
+                    details.requested.name.startsWith("kotlin-stdlib")) {
+                details.useVersion("1.9.24")
+            }
+        }
+    }
+
+    def hasAndroidPlugin = subproject.plugins.hasPlugin("com.android.application") ||
+        subproject.plugins.hasPlugin("com.android.library")
+    if (hasAndroidPlugin && subproject.hasProperty("android")) {
+        def androidExt = subproject.extensions.findByName("android")
+        if (androidExt != null && androidExt.hasProperty("compileSdk") && androidExt.compileSdk == null) {
+            androidExt.compileSdk = 36
+        }
+        subproject.android {
+            compileOptions {
+                sourceCompatibility javaVersion
+                targetCompatibility javaVersion
+            }
+        }
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        sourceCompatibility = javaLevel
+        targetCompatibility = javaLevel
+        options.compilerArgs += ["-Xlint:-options", "-Xlint:-deprecation"]
+    }
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
